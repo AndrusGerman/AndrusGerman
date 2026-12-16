@@ -1,0 +1,45 @@
+name: Actualizar actividad del perfil
+
+on:
+  schedule:
+    - cron: '17 9 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/activity.mjs'
+      - 'scripts/render-activity.mjs'
+      - 'scripts/svg.mjs'
+      - '.github/workflows/profile.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.repository == 'AndrusGerman/AndrusGerman' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Generar gráficos desde GitHub
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/render-activity.mjs
+      - name: Publicar solo las métricas que cambiaron
+        run: |
+          git add -- assets/activity*.svg assets/mobile/activity*.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Actualiza la actividad pública de GitHub"
+          git push origin HEAD:main

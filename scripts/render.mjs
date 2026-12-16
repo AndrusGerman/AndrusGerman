@@ -3,11 +3,11 @@ import { hero } from './hero.mjs'
 import { icon } from './icons.mjs'
 
 const timeline = [
-  ['2026', 'Kaido', 'Fundé Kaido y lancé Pabilo y linko.store.'],
-  ['2025–26', 'InsightOne / Agnostiko', 'Instrumenté servicios en GKE con OpenTelemetry.'],
-  ['2024–25', 'Proper Business Solutions', 'Automaticé solicitudes de permisos por WhatsApp.'],
-  ['2022–24', 'Kuarere / Babel', 'Migré microservicios de App Engine a Kubernetes.'],
-  ['2018–22', 'LinkoSoftware', 'Desarrollé sistemas de seguimiento de entregas.'],
+  ['2026', 'Kaido', 'Fundé Kaido y lancé Pabilo y linko.store.', 'Lancé Pabilo y linko.store.'],
+  ['2025–26', 'InsightOne / Agnostiko', 'Instrumenté servicios en GKE con OpenTelemetry.', 'Instrumenté GKE con OpenTelemetry.'],
+  ['2024–25', 'Proper Business Solutions', 'Automaticé solicitudes de permisos por WhatsApp.', 'Automaticé permisos por WhatsApp.'],
+  ['2022–24', 'Kuarere / Babel', 'Migré microservicios de App Engine a Kubernetes.', 'Migré servicios a Kubernetes.'],
+  ['2018–22', 'LinkoSoftware', 'Desarrollé sistemas de seguimiento de entregas.', 'Desarrollé el seguimiento de entregas.'],
 ]
 
 const tools = [
@@ -28,13 +28,13 @@ function history(mode) {
   const step = mobile ? 64 : 42
   const end = 80 + step * (timeline.length - 1)
   let body = heading('trayectoria', 'git log --graph') + rect(29, 78, 2, end - 78, c.blue)
-  timeline.forEach(([date, place, note], i) => {
+  timeline.forEach(([date, place, note, shortNote], i) => {
     const y = 80 + step * i
     const node = i ? rect(25, y - 5, 10, 10, c.blue, 2)
       : rect(22, y - 8, 16, 16, c.accent, 4) + rect(26, y - 4, 8, 8, c.bg, 1)
     const line = node + text(52, y + 6, date, 16, c.accent, 600)
-      + text(137, y + 6, place, mobile ? 17 : 18, c.ink, 600, 'start', ' class="sans"')
-      + text(mobile ? 52 : 388, mobile ? y + 30 : y + 6, note, mobile ? 15.5 : 17, c.sub, 400, 'start', ' class="sans"')
+      + text(137, y + 6, place, 18, c.ink, 600, 'start', ' class="sans"')
+      + text(mobile ? 52 : 388, mobile ? y + 31 : y + 6, mobile ? shortNote : note, mobile ? 18 : 17, c.sub, 400, 'start', ' class="sans"')
     body += animate(line, 85 * i)
   })
   save('timeline', end + (mobile ? 58 : 34), 'Trayectoria profesional de Andrus Díaz desde 2018', body)
@@ -52,7 +52,7 @@ function stack(mode) {
     const y = 64 + Math.floor(i / columns) * pitch
     const label = { 'GitHub Actions': 'Actions', 'OpenTelemetry': 'OTel', 'Google Cloud': 'GCP' }[name] ?? name
     const item = rect(x - 26, y, 52, 49, c.tile, 10) + icon(name, x - 16, y + 8, 32, dark)
-      + text(x, y + 69, label, mobile ? 15.5 : 14.5, c.ink, 500, 'middle', ' class="sans"')
+      + text(x, y + 69, label, mobile ? 17 : 14.5, c.ink, 500, 'middle', ' class="sans"')
     body += animate(item, i * 42)
   })
   save('stack', 64 + tools.length / columns * pitch + 10, tools.join(' · '), body)
@@ -82,7 +82,7 @@ function links(mode) {
       if (bit === '1') body += animate(rect((mobile ? pad : w - 67) + x * unit, 17 + y * unit, unit - .65, unit - .65, c.levels[2 + (x + y) % 4], .5), (x + y) * 45, 'on')
     }))
     rows.forEach((line, i) => {
-      body += text(pad, (mobile ? 105 : 78) + i * 22, line, mobile ? 15.5 : 17.5, c.ink, 400, 'start', ' class="sans"')
+      body += text(pad, (mobile ? 105 : 78) + i * 22, line, mobile ? 17 : 17.5, c.ink, 400, 'start', ' class="sans"')
     })
     body += rect(pad, h - 34, 10, 10, c.blue, 2) + text(pad + 19, h - 23, language, 15, c.sub)
       + text(w - pad, h - 22, '↗', 21, c.accent, 500, 'end')

@@ -72,7 +72,7 @@ for (const mode of modes) {
   data.weeks.forEach((week, i) => {
     const pos = Math.round(24 + i * pitch)
     const month = week[0].date.slice(0, 7)
-    if (month !== lastMonth && i < data.weeks.length - 2 && (i > 0 || data.weeks[3][0].date.startsWith(month))) {
+    if (month !== lastMonth && i <= data.weeks.length - 2 && (i > 0 || data.weeks[3][0].date.startsWith(month))) {
       body += text(pos, mapTop + 76, months[+month.slice(5) - 1], mobile ? 12 : 14, c.sub)
     }
     lastMonth = month

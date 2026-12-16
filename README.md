@@ -64,33 +64,13 @@ En mi [laboratorio](https://andrusdiaz.dev/#laboratorio) también convierto fras
 </p>
 
 <p align="center">
-<a href="https://github.com/AndrusGerman/pabilo-sdk-ts"><picture>
-  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/mobile/pabilo-sdk-ts.svg">
-  <source media="(max-width: 760px)" srcset="./assets/mobile/pabilo-sdk-ts-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/pabilo-sdk-ts.svg">
-  <img width="49%" src="./assets/pabilo-sdk-ts-light.svg" alt="Pabilo SDK · Pagos venezolanos en TypeScript">
-</picture></a>
-<a href="https://github.com/AndrusGerman/go-criteria"><picture>
-  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/mobile/go-criteria.svg">
-  <source media="(max-width: 760px)" srcset="./assets/mobile/go-criteria-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/go-criteria.svg">
-  <img width="49%" src="./assets/go-criteria-light.svg" alt="Go Criteria · Filtros de consulta reutilizables en Go">
-</picture></a>
+<a href="https://github.com/AndrusGerman/pabilo-sdk-ts"><picture><source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/mobile/pabilo-sdk-ts.svg"><source media="(max-width: 760px)" srcset="./assets/mobile/pabilo-sdk-ts-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/pabilo-sdk-ts.svg"><img width="49%" src="./assets/pabilo-sdk-ts-light.svg" alt="Pabilo SDK · Pagos venezolanos en TypeScript"></picture></a>
+<a href="https://github.com/AndrusGerman/go-criteria"><picture><source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/mobile/go-criteria.svg"><source media="(max-width: 760px)" srcset="./assets/mobile/go-criteria-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/go-criteria.svg"><img width="49%" src="./assets/go-criteria-light.svg" alt="Go Criteria · Filtros de consulta reutilizables en Go"></picture></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/AndrusGerman/rose-multi-lang"><picture>
-  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/mobile/rose-multi-lang.svg">
-  <source media="(max-width: 760px)" srcset="./assets/mobile/rose-multi-lang-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/rose-multi-lang.svg">
-  <img width="49%" src="./assets/rose-multi-lang-light.svg" alt="Rosa Eterna · Una rosa en 3D con 22.186 frases en 180 idiomas">
-</picture></a>
-<a href="https://github.com/AndrusGerman/aura-mesh"><picture>
-  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/mobile/aura-mesh.svg">
-  <source media="(max-width: 760px)" srcset="./assets/mobile/aura-mesh-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/aura-mesh.svg">
-  <img width="49%" src="./assets/aura-mesh-light.svg" alt="AuraMesh · Una malla de luz que responde a los gestos de las manos">
-</picture></a>
+<a href="https://github.com/AndrusGerman/rose-multi-lang"><picture><source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/mobile/rose-multi-lang.svg"><source media="(max-width: 760px)" srcset="./assets/mobile/rose-multi-lang-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/rose-multi-lang.svg"><img width="49%" src="./assets/rose-multi-lang-light.svg" alt="Rosa Eterna · Una rosa en 3D con 22.186 frases en 180 idiomas"></picture></a>
+<a href="https://github.com/AndrusGerman/aura-mesh"><picture><source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/mobile/aura-mesh.svg"><source media="(max-width: 760px)" srcset="./assets/mobile/aura-mesh-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/aura-mesh.svg"><img width="49%" src="./assets/aura-mesh-light.svg" alt="AuraMesh · Una malla de luz que responde a los gestos de las manos"></picture></a>
 </p>
 
 <p align="center">

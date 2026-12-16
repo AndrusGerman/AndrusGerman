@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="60" viewBox="0 0 210 60" role="img">
+<title>Web</title>
+<style>
+text{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}
+@keyframes rise{from{opacity:.05;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@keyframes on{from{opacity:.08}to{opacity:1}}
+.rise{animation:rise .55s ease-out backwards}.on{animation:on .48s ease-out backwards}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="0.5" y="0.5" width="209" height="59" rx="14" fill="#080f1c" stroke="#20344e"/>
+<g transform="translate(18 18)" fill="none" stroke="#62c7ff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2q-9 10 0 20q9-10 0-20"/></g><text x="55" y="38" fill="#eef6ff" font-size="23" font-weight="600" text-anchor="start" class="sans">Web</text><text x="189" y="38" fill="#62c7ff" font-size="22" font-weight="400" text-anchor="end">↗</text>
+</svg>

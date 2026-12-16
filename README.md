@@ -1,67 +1,110 @@
-<div align="center">
+<p align="center">
+<a href="https://andrusdiaz.dev/"><picture>
+  <source media="(max-width: 760px)" srcset="./assets/mobile/hero.svg">
+  <img width="100%" src="./assets/hero.svg" alt="Andrus Díaz · Ingeniero de software, fundador de Kaido y SRE · Venezuela">
+</picture></a>
+</p>
 
-*＼Hi, I'm Andrus!／*
+En [Kaido](https://kaidogroup.tech/) construyo y opero productos para comercios venezolanos. Con [Pabilo](https://pabilo.app/) verifico pagos y con [linko.store](https://linko.store/) conecto las ventas con el inventario. Escribo servicios en **Go**, desarrollo interfaces con **TypeScript** y despliego en **Kubernetes**.
 
-</div>
+En mi [laboratorio](https://andrusdiaz.dev/#laboratorio) también convierto frases en pétalos, dibujo con las manos y programo mundos que cambian con cada partida.
 
-<div align="center">
-        <img src="https://avatars.githubusercontent.com/u/30560543?v=4" width="20%">
-</div>
+<p align="center">
+<a href="https://andrusdiaz.dev/#trayectoria"><picture>
+  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/mobile/timeline.svg">
+  <source media="(max-width: 760px)" srcset="./assets/mobile/timeline-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/timeline.svg">
+  <img width="100%" src="./assets/timeline-light.svg" alt="Trayectoria · Kaido (2026), InsightOne / Agnostiko (2025–2026), Proper Business Solutions (2024–2025), Kuarere / Babel (2022–2024) y LinkoSoftware (2018–2022).">
+</picture></a>
+</p>
 
+<p align="center">
+<a href="https://andrusdiaz.dev/#stack"><picture>
+  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/mobile/stack.svg">
+  <source media="(max-width: 760px)" srcset="./assets/mobile/stack-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack.svg">
+  <img width="100%" src="./assets/stack-light.svg" alt="Go, TypeScript, Python, Node.js, Angular, React, Flutter, Astro, PostgreSQL, Redis, MongoDB, Docker, Kubernetes, Google Cloud, AWS, GitHub Actions, OpenTelemetry, Prometheus, Grafana y Linux.">
+</picture></a>
+</p>
 
+<details>
+<summary>Ver mi stack completo</summary>
 
+| Área | Tecnologías |
+| --- | --- |
+| Lenguajes | Go, TypeScript, JavaScript, Python, Dart |
+| Interfaces y gráficos | Angular, React, Flutter, Astro, Three.js |
+| Servicios | Node.js, REST, gRPC, WebSockets, RabbitMQ |
+| Datos | PostgreSQL, CloudNativePG, Cloud SQL, MongoDB, Redis |
+| Plataforma | Linux, Docker, Kubernetes, k3s, GKE |
+| Nube y redes | Google Cloud, AWS, Cloudflare Tunnels, WireGuard, Ingress |
+| Entrega | GitHub Actions, Flux, Kustomize, KEDA, External Secrets |
+| Observabilidad | OpenTelemetry, Prometheus, Grafana, Cloud Monitoring, Cloud Logging |
 
-<div align="center">
-<img src="https://typograssy.deno.dev/api?text=echo%20AndrusCodex%20&l0=f5f5ff&l1=c5cae9&l2=7986cb&l3=aab2da&l4=1a237e&frame=7986cb&speed=100" />
-</div>
+</details>
 
-## ❯ AndrusCodex
+<p align="center">
+<a href="https://github.com/AndrusGerman?tab=repositories"><picture>
+  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/mobile/activity.svg">
+  <source media="(max-width: 760px)" srcset="./assets/mobile/activity-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity.svg">
+  <img width="100%" src="./assets/activity-light.svg" alt="Actividad semanal en GitHub, contribuciones, commits públicos, repositorios, estrellas, distribución de lenguajes y rachas durante el último año.">
+</picture></a>
+</p>
 
-I'm Andrus, a software engineer 💻
-I am passionate to learn and try new things.
-Tech geek and latest news, with anything that has wires lights or a simple circuit board.
+<sub>El calendario incluye las contribuciones visibles en mi perfil. Los lenguajes y las estrellas corresponden a mis repositorios públicos sin forks. [Actualización diaria](https://github.com/AndrusGerman/AndrusGerman/actions/workflows/profile.yml).</sub>
 
+<p align="center">
+<a href="https://github.com/AndrusGerman?tab=repositories"><picture>
+  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/mobile/projects.svg">
+  <source media="(max-width: 760px)" srcset="./assets/mobile/projects-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects.svg">
+  <img width="100%" src="./assets/projects-light.svg" alt="Proyectos de código abierto">
+</picture></a>
+</p>
 
+<p align="center">
+<a href="https://github.com/AndrusGerman/pabilo-sdk-ts"><picture>
+  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/mobile/pabilo-sdk-ts.svg">
+  <source media="(max-width: 760px)" srcset="./assets/mobile/pabilo-sdk-ts-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pabilo-sdk-ts.svg">
+  <img width="49%" src="./assets/pabilo-sdk-ts-light.svg" alt="Pabilo SDK · Pagos venezolanos en TypeScript">
+</picture></a>
+<a href="https://github.com/AndrusGerman/go-criteria"><picture>
+  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/mobile/go-criteria.svg">
+  <source media="(max-width: 760px)" srcset="./assets/mobile/go-criteria-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/go-criteria.svg">
+  <img width="49%" src="./assets/go-criteria-light.svg" alt="Go Criteria · Filtros de consulta reutilizables en Go">
+</picture></a>
+</p>
 
-<div align="center">
-<a href="http://www.linkedin.com/in/andruscodex" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="andrusgerman" height="30" width="40"></a>
-<a href="https://dev.to/andrusgerman" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="andrusgerman" height="30" width="40"></a>
-</div>
+<p align="center">
+<a href="https://github.com/AndrusGerman/rose-multi-lang"><picture>
+  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/mobile/rose-multi-lang.svg">
+  <source media="(max-width: 760px)" srcset="./assets/mobile/rose-multi-lang-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/rose-multi-lang.svg">
+  <img width="49%" src="./assets/rose-multi-lang-light.svg" alt="Rosa Eterna · Una rosa en 3D con 22.186 frases en 180 idiomas">
+</picture></a>
+<a href="https://github.com/AndrusGerman/aura-mesh"><picture>
+  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/mobile/aura-mesh.svg">
+  <source media="(max-width: 760px)" srcset="./assets/mobile/aura-mesh-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/aura-mesh.svg">
+  <img width="49%" src="./assets/aura-mesh-light.svg" alt="AuraMesh · Una malla de luz que responde a los gestos de las manos">
+</picture></a>
+</p>
 
+<p align="center">
+  <a href="https://andrusdiaz.dev/"><picture><source media="(max-width: 760px)" srcset="./assets/mobile/web.svg"><img width="23%" src="./assets/web.svg" alt="Portafolio de Andrus Díaz"></picture></a>
+  <a href="https://www.linkedin.com/in/andruscodex"><picture><source media="(max-width: 760px)" srcset="./assets/mobile/linkedin.svg"><img width="23%" src="./assets/linkedin.svg" alt="LinkedIn"></picture></a>
+  <a href="https://dev.to/andrusgerman"><picture><source media="(max-width: 760px)" srcset="./assets/mobile/dev.svg"><img width="23%" src="./assets/dev.svg" alt="Artículos en DEV.to"></picture></a>
+  <a href="mailto:contacto@andrusdiaz.dev"><picture><source media="(max-width: 760px)" srcset="./assets/mobile/mail.svg"><img width="23%" src="./assets/mail.svg" alt="Escríbeme a contacto@andrusdiaz.dev"></picture></a>
+</p>
 
-## ❯ printenv
-
-<div align="center">
-
-![Manjaro Linux](https://img.shields.io/badge/btw-i_use_Manjaro-1793D1?style=flat-square&logo=arch-linux&logoColor=white)
-
-<img src="https://img.shields.io/static/v1?label=OS&message=Manjaro%20Linux%20&color=blue&style=flat-square"/> <img src="https://img.shields.io/static/v1?label=WM&message=KDE&color=lightgray&style=flat-square"/> <img src="https://img.shields.io/static/v1?label=Editor&message=VS%20Code&color=green&style=flat-square"/> <img src="https://img.shields.io/static/v1?label=Browser&message=Chrome&color=orange&style=flat-square"/> <img src="https://img.shields.io/static/v1?label=Keyboard&message=HHKB&color=lightgray&style=flat-square"/>
-</div>
-
-
-## ❯ print tools
-
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://ionicframework.com" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Ionic_Logo.svg" alt="ionic" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://nuxtjs.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/nuxtjs/nuxtjs-icon.svg" alt="nuxtjs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> <a href="https://vuetifyjs.com/en/" target="_blank" rel="noreferrer"> <img src="https://bestofjs.org/logos/vuetify.svg" alt="vuetify" width="40" height="40"/> </a> </p>
-
-## ❯ aptitud
-
-* Golang (+8 years)
-* Kubernetes (+6 years)
-* Angular (+7 years)
-* Postgresql (+7 years)
-* TypeScript (+7 years)
-* JavaScript (+8 years)
-* NodeJS (+7 years)
-* Flutter (+6 years)
-* Linux (+9 years)
-* AWS (+6 years)
-* CI/CD (+5 years)
-* Docker (+7 years)
-* Jenkins
-* SOLID
-* Firebase
-* Git
-
-
-
-
+<p align="center">
+<a href="https://github.com/AndrusGerman/AndrusGerman"><picture>
+  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/mobile/footer.svg">
+  <source media="(max-width: 760px)" srcset="./assets/mobile/footer-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer.svg">
+  <img width="100%" src="./assets/footer-light.svg" alt="git push origin main · Ver el código de este perfil">
+</picture></a>
+</p>

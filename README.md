@@ -9,6 +9,8 @@ En [Kaido](https://kaidogroup.tech/) construyo y opero productos para comercios 
 
 En [Vulcan Code Framework](https://github.com/AndrusGerman/Vulcan-Code-Framework) investigo qué partes de la codificación de vídeo conviene mover de la CPU a la GPU. Mido cómo cambia la velocidad, cuánto ocupa el vídeo y qué calidad conserva.
 
+Con [Vektun](https://github.com/AndrusGerman/Vektun) escribo kernels y entreno redes neuronales desde Go con Vulkan. Lo uso en [IronMind](https://github.com/AndrusGerman/IronMind), una arena de tanques donde puedes observar cómo aprenden dos rivales o jugar contra uno que aprende de tus partidas.
+
 En mi [laboratorio](https://andrusdiaz.dev/#laboratorio) también convierto frases en pétalos, dibujo con las manos y programo mundos que cambian con cada partida.
 
 <p align="center">
@@ -64,6 +66,11 @@ En mi [laboratorio](https://andrusdiaz.dev/#laboratorio) también convierto fras
   <source media="(prefers-color-scheme: dark)" srcset="./assets/projects.svg">
   <img width="100%" src="./assets/projects-light.svg" alt="Proyectos de código abierto">
 </picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/AndrusGerman/Vektun"><picture><source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/mobile/Vektun.svg"><source media="(max-width: 760px)" srcset="./assets/mobile/Vektun-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/Vektun.svg"><img width="49%" src="./assets/Vektun-light.svg" alt="Vektun · Cómputo en GPU y redes neuronales en Go con Vulkan"></picture></a>
+<a href="https://github.com/AndrusGerman/IronMind"><picture><source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/mobile/IronMind.svg"><source media="(max-width: 760px)" srcset="./assets/mobile/IronMind-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/IronMind.svg"><img width="49%" src="./assets/IronMind-light.svg" alt="IronMind · Tanques que aprenden a combatir con Vektun"></picture></a>
 </p>
 
 <p align="center">

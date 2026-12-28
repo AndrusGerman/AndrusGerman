@@ -16,6 +16,8 @@ const tools = [
 ]
 
 const projects = [
+  ['Vektun', 'Go', 'Cómputo en GPU y redes neuronales', 'con Go y Vulkan.', '110000011/110000011/011000110/011000110/001101100/001101100/000111000/000111000/000010000'],
+  ['IronMind', 'Go', 'Dos tanques aprenden a luchar', 'con redes entrenadas en Vektun.', '000010000/000010000/110010011/111111111/101111101/101111101/111111111/110000011/110000011'],
   ['pabilo-sdk-ts', 'TypeScript', 'SDK para integrar pagos venezolanos', 'en aplicaciones web.', '001111100/010000010/100100001/101111101/100101001/101100001/100000001/010000010/001111100'],
   ['go-criteria', 'Go', 'Filtros de consulta reutilizables', 'con el patrón Criteria.', '111111111/011111110/001111100/000111000/000111000/000111000/000110000/000100000/000000000'],
   ['rose-multi-lang', 'TypeScript', 'Una rosa 3D con 22.186 frases', 'de amor en 180 idiomas.', '001101100/011010110/101101101/110111011/011010110/001111100/000010011/011010110/000111000'],

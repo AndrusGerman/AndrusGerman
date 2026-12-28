@@ -7,6 +7,8 @@
 
 En [Kaido](https://kaidogroup.tech/) construyo y opero productos para comercios venezolanos. Con [Pabilo](https://pabilo.app/) verifico pagos y con [linko.store](https://linko.store/) conecto las ventas con el inventario. Escribo servicios en **Go**, desarrollo interfaces con **TypeScript** y despliego en **Kubernetes**.
 
+En [Vulcan Code Framework](https://github.com/AndrusGerman/Vulcan-Code-Framework) investigo qué partes de la codificación de vídeo conviene mover de la CPU a la GPU. Mido cómo cambia la velocidad, cuánto ocupa el vídeo y qué calidad conserva.
+
 En mi [laboratorio](https://andrusdiaz.dev/#laboratorio) también convierto frases en pétalos, dibujo con las manos y programo mundos que cambian con cada partida.
 
 <p align="center">
@@ -32,7 +34,8 @@ En mi [laboratorio](https://andrusdiaz.dev/#laboratorio) también convierto fras
 
 | Área | Tecnologías |
 | --- | --- |
-| Lenguajes | Go, TypeScript, JavaScript, Python, Dart |
+| Lenguajes | Go, TypeScript, JavaScript, Python, Dart, C++ |
+| Vídeo y GPU | Vulkan Compute, GLSL, FFmpeg, VVenC, SVT-AV2 |
 | Interfaces y gráficos | Angular, React, Flutter, Astro, Three.js |
 | Servicios | Node.js, REST, gRPC, WebSockets, RabbitMQ |
 | Datos | PostgreSQL, CloudNativePG, Cloud SQL, MongoDB, Redis |
@@ -60,6 +63,15 @@ En mi [laboratorio](https://andrusdiaz.dev/#laboratorio) también convierto fras
   <source media="(max-width: 760px)" srcset="./assets/mobile/projects-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/projects.svg">
   <img width="100%" src="./assets/projects-light.svg" alt="Proyectos de código abierto">
+</picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/AndrusGerman/Vulcan-Code-Framework"><picture>
+  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/mobile/vkcf.svg">
+  <source media="(max-width: 760px)" srcset="./assets/mobile/vkcf-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/vkcf.svg">
+  <img width="100%" src="./assets/vkcf-light.svg" alt="Vulcan Code Framework · Codificación híbrida de vídeo VVC y AV2 con C++, Vulkan Compute y FFmpeg.">
 </picture></a>
 </p>
 
